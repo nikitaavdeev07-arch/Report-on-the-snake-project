@@ -78,3 +78,5 @@ def check_collision(snake_body, field_width, field_height):
     if not (0 <= head_row < field_height and 0 <= head_column < field_width):
         return True
     return (head_row, head_column) in snake_body[1:]
+    ## Ссылка на репозиторий с проектом
+https://github.com/nikitaavdeev07-arch/Project-the-snake
