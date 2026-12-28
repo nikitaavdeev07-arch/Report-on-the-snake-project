@@ -82,3 +82,7 @@ def check_collision(snake_body, field_width, field_height):
 Ссылка на репозиторий с проектом
     
 https://github.com/nikitaavdeev07-arch/Project-the-snake
+
+![Скриншот выполнения спринта](yandex.PNG)
+
+*Скриншот выполнения спринта «ООП и другие полезные вещи, которые нужно знать».*
