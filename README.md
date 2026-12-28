@@ -79,7 +79,6 @@ def check_collision(snake_body, field_width, field_height):
         return True
     return (head_row, head_column) in snake_body[1:]
 
-
     Ссылка на репозиторий с проектом
 
 https://github.com/nikitaavdeev07-arch/Project-the-snake
